@@ -1,0 +1,23 @@
+
+#include <iostream>
+using namespace std;
+
+int fn1() {
+    int *p = new int(5);
+
+    int result = *p;
+
+    delete p;
+    p = 0;
+
+    return result;
+}
+
+int main() {
+    int a = fn1();
+
+    cout << "the value of a is: " << a << endl;
+
+    return 0;
+}
+
